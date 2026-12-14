@@ -1,0 +1,584 @@
+{
+  "description": "Most used online news brands in the United States (weekly reach) from the Reuters Institute Digital News Report. Entries flagged generic are survey categories rather than single websites. 2013 replaces 2012, for which Reuters published no US brand data.",
+  "years": {
+    "2013": {
+      "source": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/wp-content/uploads/2014/05/Reuters-Institute-Digital-News-Report-2013.pdf",
+      "location": "Figure 3.3d 'Top US online and offline brands compared', p. 58 of the PDF",
+      "country": "United States",
+      "metric": "Used to access news in the last week (%), base n=1973",
+      "top_websites": [
+        {
+          "rank": 1,
+          "name": "Yahoo",
+          "domain": "news.yahoo.com",
+          "weekly_reach_pct": 32
+        },
+        {
+          "rank": 2,
+          "name": "Fox News",
+          "domain": "www.foxnews.com",
+          "weekly_reach_pct": 22
+        },
+        {
+          "rank": 3,
+          "name": "Huffington Post",
+          "domain": "www.huffingtonpost.com",
+          "weekly_reach_pct": 17
+        },
+        {
+          "rank": 4,
+          "name": "A local newspaper",
+          "domain": null,
+          "weekly_reach_pct": 17,
+          "generic": true
+        },
+        {
+          "rank": 5,
+          "name": "CNN",
+          "domain": "edition.cnn.com",
+          "weekly_reach_pct": 17
+        },
+        {
+          "rank": 6,
+          "name": "NBC/MSNBC",
+          "domain": "www.nbcnews.com",
+          "weekly_reach_pct": 15
+        },
+        {
+          "rank": 7,
+          "name": "Google News",
+          "domain": "news.google.com",
+          "weekly_reach_pct": 15
+        },
+        {
+          "rank": 8,
+          "name": "Local television news",
+          "domain": null,
+          "weekly_reach_pct": 14,
+          "generic": true
+        },
+        {
+          "rank": 9,
+          "name": "MSN",
+          "domain": "www.msn.com",
+          "weekly_reach_pct": 13
+        },
+        {
+          "rank": 10,
+          "name": "The New York Times",
+          "domain": "www.nytimes.com",
+          "weekly_reach_pct": 9
+        },
+        {
+          "rank": 11,
+          "name": "ABC News",
+          "domain": "abcnews.go.com",
+          "weekly_reach_pct": 9
+        },
+        {
+          "rank": 12,
+          "name": "The Washington Post",
+          "domain": "www.washingtonpost.com",
+          "weekly_reach_pct": 8
+        }
+      ]
+    },
+    "2019": {
+      "source": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/survey/2019/united-states-2019/index.html",
+      "data": "https://datawrapper.dwcdn.net/xDXRo/2/",
+      "country": "United States",
+      "metric": "Used last week (%), used three days or more (%)",
+      "top_websites": [
+        {
+          "rank": 1,
+          "name": "Yahoo! News",
+          "domain": "news.yahoo.com",
+          "weekly_reach_pct": 20,
+          "three_plus_days_pct": 12
+        },
+        {
+          "rank": 2,
+          "name": "CNN.com",
+          "domain": "edition.cnn.com",
+          "weekly_reach_pct": 19,
+          "three_plus_days_pct": 12
+        },
+        {
+          "rank": 3,
+          "name": "Fox News online",
+          "domain": "www.foxnews.com",
+          "weekly_reach_pct": 19,
+          "three_plus_days_pct": 13
+        },
+        {
+          "rank": 4,
+          "name": "HuffPost",
+          "domain": "www.huffpost.com",
+          "weekly_reach_pct": 18,
+          "three_plus_days_pct": 9
+        },
+        {
+          "rank": 5,
+          "name": "New York Times online",
+          "domain": "www.nytimes.com",
+          "weekly_reach_pct": 17,
+          "three_plus_days_pct": 9
+        },
+        {
+          "rank": 6,
+          "name": "Washington Post online",
+          "domain": "www.washingtonpost.com",
+          "weekly_reach_pct": 15,
+          "three_plus_days_pct": 8
+        },
+        {
+          "rank": 7,
+          "name": "BuzzFeed News",
+          "domain": "www.buzzfeednews.com",
+          "weekly_reach_pct": 15,
+          "three_plus_days_pct": 6
+        },
+        {
+          "rank": 8,
+          "name": "NBC/MSNBC News online",
+          "domain": "www.nbcnews.com",
+          "weekly_reach_pct": 15,
+          "three_plus_days_pct": 8
+        },
+        {
+          "rank": 9,
+          "name": "Local television news sites online",
+          "domain": null,
+          "weekly_reach_pct": 14,
+          "three_plus_days_pct": 8,
+          "generic": true
+        },
+        {
+          "rank": 10,
+          "name": "BBC News online",
+          "domain": "www.bbc.com",
+          "weekly_reach_pct": 11,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 11,
+          "name": "MSN News",
+          "domain": "www.msn.com",
+          "weekly_reach_pct": 11,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 12,
+          "name": "Regional or local newspaper website",
+          "domain": null,
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 4,
+          "generic": true
+        },
+        {
+          "rank": 13,
+          "name": "NPR News online",
+          "domain": "www.npr.org",
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 14,
+          "name": "Website of a city paper (e.g., Boston Globe)",
+          "domain": null,
+          "weekly_reach_pct": 9,
+          "three_plus_days_pct": 4,
+          "generic": true
+        },
+        {
+          "rank": 15,
+          "name": "USA Today online",
+          "domain": "www.usatoday.com",
+          "weekly_reach_pct": 9,
+          "three_plus_days_pct": 3
+        },
+        {
+          "rank": 16,
+          "name": "ABC News online",
+          "domain": "abcnews.go.com",
+          "weekly_reach_pct": 9,
+          "three_plus_days_pct": 4
+        }
+      ]
+    },
+    "2025": {
+      "source": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/united-states",
+      "data": "https://datawrapper.dwcdn.net/5jNLd/1/",
+      "country": "United States",
+      "metric": "Weekly use (%), at least 3 days per week (%)",
+      "top_websites": [
+        {
+          "rank": 1,
+          "name": "CNN online",
+          "domain": "edition.cnn.com",
+          "weekly_reach_pct": 23,
+          "three_plus_days_pct": 17
+        },
+        {
+          "rank": 2,
+          "name": "Fox News online",
+          "domain": "www.foxnews.com",
+          "weekly_reach_pct": 22,
+          "three_plus_days_pct": 17
+        },
+        {
+          "rank": 3,
+          "name": "Yahoo! News",
+          "domain": "news.yahoo.com",
+          "weekly_reach_pct": 18,
+          "three_plus_days_pct": 10
+        },
+        {
+          "rank": 4,
+          "name": "New York Times",
+          "domain": "www.nytimes.com",
+          "weekly_reach_pct": 16,
+          "three_plus_days_pct": 9
+        },
+        {
+          "rank": 5,
+          "name": "Local television news sites online",
+          "domain": null,
+          "weekly_reach_pct": 14,
+          "three_plus_days_pct": 9,
+          "generic": true
+        },
+        {
+          "rank": 6,
+          "name": "BBC News online",
+          "domain": "www.bbc.com",
+          "weekly_reach_pct": 13,
+          "three_plus_days_pct": 8
+        },
+        {
+          "rank": 7,
+          "name": "USA Today online",
+          "domain": "www.usatoday.com",
+          "weekly_reach_pct": 12,
+          "three_plus_days_pct": 6
+        },
+        {
+          "rank": 8,
+          "name": "Washington Post online",
+          "domain": "www.washingtonpost.com",
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 9,
+          "name": "Wall Street Journal online",
+          "domain": "www.wsj.com",
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 10,
+          "name": "ABC News online",
+          "domain": "abcnews.go.com",
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 11,
+          "name": "NBC/MSNBC News online",
+          "domain": "www.nbcnews.com",
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 6
+        },
+        {
+          "rank": 12,
+          "name": "CBS News online",
+          "domain": "www.cbsnews.com",
+          "weekly_reach_pct": 10,
+          "three_plus_days_pct": 5
+        },
+        {
+          "rank": 13,
+          "name": "MSN News",
+          "domain": "www.msn.com",
+          "weekly_reach_pct": 8,
+          "three_plus_days_pct": 4
+        },
+        {
+          "rank": 14,
+          "name": "New York Post online",
+          "domain": "nypost.com",
+          "weekly_reach_pct": 7,
+          "three_plus_days_pct": 3
+        },
+        {
+          "rank": 15,
+          "name": "Other regional or local newspaper website",
+          "domain": null,
+          "weekly_reach_pct": 7,
+          "three_plus_days_pct": 3,
+          "generic": true
+        },
+        {
+          "rank": 16,
+          "name": "Website of a national news magazine",
+          "domain": null,
+          "weekly_reach_pct": 7,
+          "three_plus_days_pct": 3,
+          "generic": true
+        }
+      ]
+    }
+  },
+  "all_websites": [
+    {
+      "name": "Yahoo! News",
+      "domain": "news.yahoo.com",
+      "years": {
+        "2013": {
+          "rank": 1,
+          "weekly_reach_pct": 32
+        },
+        "2019": {
+          "rank": 1,
+          "weekly_reach_pct": 20
+        },
+        "2025": {
+          "rank": 3,
+          "weekly_reach_pct": 18
+        }
+      }
+    },
+    {
+      "name": "CNN online",
+      "domain": "edition.cnn.com",
+      "years": {
+        "2013": {
+          "rank": 5,
+          "weekly_reach_pct": 17
+        },
+        "2019": {
+          "rank": 2,
+          "weekly_reach_pct": 19
+        },
+        "2025": {
+          "rank": 1,
+          "weekly_reach_pct": 23
+        }
+      }
+    },
+    {
+      "name": "Fox News online",
+      "domain": "www.foxnews.com",
+      "years": {
+        "2013": {
+          "rank": 2,
+          "weekly_reach_pct": 22
+        },
+        "2019": {
+          "rank": 3,
+          "weekly_reach_pct": 19
+        },
+        "2025": {
+          "rank": 2,
+          "weekly_reach_pct": 22
+        }
+      }
+    },
+    {
+      "name": "New York Times",
+      "domain": "www.nytimes.com",
+      "years": {
+        "2013": {
+          "rank": 10,
+          "weekly_reach_pct": 9
+        },
+        "2019": {
+          "rank": 5,
+          "weekly_reach_pct": 17
+        },
+        "2025": {
+          "rank": 4,
+          "weekly_reach_pct": 16
+        }
+      }
+    },
+    {
+      "name": "NBC/MSNBC News online",
+      "domain": "www.nbcnews.com",
+      "years": {
+        "2013": {
+          "rank": 6,
+          "weekly_reach_pct": 15
+        },
+        "2019": {
+          "rank": 8,
+          "weekly_reach_pct": 15
+        },
+        "2025": {
+          "rank": 11,
+          "weekly_reach_pct": 10
+        }
+      }
+    },
+    {
+      "name": "Washington Post online",
+      "domain": "www.washingtonpost.com",
+      "years": {
+        "2013": {
+          "rank": 12,
+          "weekly_reach_pct": 8
+        },
+        "2019": {
+          "rank": 6,
+          "weekly_reach_pct": 15
+        },
+        "2025": {
+          "rank": 8,
+          "weekly_reach_pct": 10
+        }
+      }
+    },
+    {
+      "name": "MSN News",
+      "domain": "www.msn.com",
+      "years": {
+        "2013": {
+          "rank": 9,
+          "weekly_reach_pct": 13
+        },
+        "2019": {
+          "rank": 11,
+          "weekly_reach_pct": 11
+        },
+        "2025": {
+          "rank": 13,
+          "weekly_reach_pct": 8
+        }
+      }
+    },
+    {
+      "name": "ABC News online",
+      "domain": "abcnews.go.com",
+      "years": {
+        "2013": {
+          "rank": 11,
+          "weekly_reach_pct": 9
+        },
+        "2019": {
+          "rank": 16,
+          "weekly_reach_pct": 9
+        },
+        "2025": {
+          "rank": 10,
+          "weekly_reach_pct": 10
+        }
+      }
+    },
+    {
+      "name": "HuffPost",
+      "domain": "www.huffpost.com",
+      "years": {
+        "2013": {
+          "rank": 3,
+          "weekly_reach_pct": 17
+        },
+        "2019": {
+          "rank": 4,
+          "weekly_reach_pct": 18
+        }
+      },
+      "alt_domains": [
+        "www.huffingtonpost.com"
+      ]
+    },
+    {
+      "name": "BBC News online",
+      "domain": "www.bbc.com",
+      "years": {
+        "2019": {
+          "rank": 10,
+          "weekly_reach_pct": 11
+        },
+        "2025": {
+          "rank": 6,
+          "weekly_reach_pct": 13
+        }
+      }
+    },
+    {
+      "name": "USA Today online",
+      "domain": "www.usatoday.com",
+      "years": {
+        "2019": {
+          "rank": 15,
+          "weekly_reach_pct": 9
+        },
+        "2025": {
+          "rank": 7,
+          "weekly_reach_pct": 12
+        }
+      }
+    },
+    {
+      "name": "Google News",
+      "domain": "news.google.com",
+      "years": {
+        "2013": {
+          "rank": 7,
+          "weekly_reach_pct": 15
+        }
+      }
+    },
+    {
+      "name": "BuzzFeed News",
+      "domain": "www.buzzfeednews.com",
+      "years": {
+        "2019": {
+          "rank": 7,
+          "weekly_reach_pct": 15
+        }
+      }
+    },
+    {
+      "name": "NPR News online",
+      "domain": "www.npr.org",
+      "years": {
+        "2019": {
+          "rank": 13,
+          "weekly_reach_pct": 10
+        }
+      }
+    },
+    {
+      "name": "Wall Street Journal online",
+      "domain": "www.wsj.com",
+      "years": {
+        "2025": {
+          "rank": 9,
+          "weekly_reach_pct": 10
+        }
+      }
+    },
+    {
+      "name": "CBS News online",
+      "domain": "www.cbsnews.com",
+      "years": {
+        "2025": {
+          "rank": 12,
+          "weekly_reach_pct": 10
+        }
+      }
+    },
+    {
+      "name": "New York Post online",
+      "domain": "nypost.com",
+      "years": {
+        "2025": {
+          "rank": 14,
+          "weekly_reach_pct": 7
+        }
+      }
+    }
+  ]
+}

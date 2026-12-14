@@ -1,0 +1,6 @@
+model,tp,fp,fn,tn,accuracy_%,precision_%,recall_%,f1_%
+econodetect,0,0,9,91,91.0,0.0,0.0,0.0
+lexicon,8,9,1,82,90.0,47.1,88.9,61.5
+parlacap,3,13,6,78,81.0,18.8,33.3,24.0
+zero_shot,6,6,3,85,91.0,50.0,66.7,57.1
+lexicon+zero_shot,5,1,4,90,95.0,83.3,55.6,66.7

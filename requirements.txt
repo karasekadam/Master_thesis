@@ -1,0 +1,25 @@
+# python 3.12, install with: python -m pip install -r requirements.txt
+# torch with cuda: python -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+numpy==2.5.4
+pandas==3.0.6
+requests==2.34.2
+tqdm==4.70.1
+# ridge regression, random forest, pca and the filter evaluation metrics
+scikit-learn==1.9.1
+# diebold-mariano test of the backtest
+statsmodels==0.15.0
+scipy==1.18.1
+matplotlib==3.11.2
+# treemap of the lexicon words
+squarify==0.4.5
+threadpoolctl==3.8.0
+optuna==5.1.0
+vaderSentiment==3.3.2
+torch==2.14.1
+transformers==5.20.2
+tokenizers==0.23.3
+huggingface_hub==2.2.0
+safetensors==0.8.0
+# tokenizer of the deberta absa model
+sentencepiece==0.2.2
+protobuf==7.36.2

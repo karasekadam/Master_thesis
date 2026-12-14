@@ -1,0 +1,70 @@
+% idea of the kernel distribution regression: two windows with the same average score get different window vectors
+% compile with pdflatex, the output kernel_structure.pdf is included in the thesis with \includegraphics
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usetikzlibrary{positioning, arrows.meta, calc}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\small,
+    article/.style={circle, fill=black, inner sep=0pt, minimum size=4.5pt},
+    vector/.style={draw, minimum width=3.6cm, minimum height=0.65cm, fill=gray!20},
+    model/.style={draw, thick, rounded corners, fill=gray!8, align=center, minimum height=0.9cm},
+    target/.style={draw, thick, rounded corners, minimum width=1.6cm, minimum height=0.7cm, inner xsep=8pt},
+    axis/.style={->, gray},
+    arrow/.style={-{Stealth}, thick}
+  ]
+
+  % headings of the steps
+  \node at (0, 2.5) {\textbf{Article scores}};
+  \node at (5.5, 2.5) {\textbf{Fourier features} ($\omega = 1$)};
+  \node at (11.2, 2.5) {\textbf{Window mean}};
+  \node at (3.75, 1.7) {$\cos(x)$};
+  \node at (7.25, 1.7) {$\sin(x)$};
+
+  % one row for each window: vertical position, name, scores, window vector
+  \foreach \y/\name/\scores/\vectorvalues in {
+    0/A/{-0.3, 0, 0.3}/{0.97,\, 0,\, \ldots},
+    -2.9/B/{-1.4, -0.8, 2.2}/{0.09,\, -0.30,\, \ldots}} {
+    \begin{scope}[shift={(0, \y)}]
+      % scores on a line
+      \node at (0, 0.75) {Window \name};
+      \draw[axis] (-1.45, 0) -- (1.45, 0);
+      \draw[gray] (0, -0.13) -- (0, 0.13);
+      \foreach \s in \scores {\node[article] at (0.55*\s, 0) {};}
+      \node at (0, -0.5) {$\scores$};
+      \node at (0, -0.95) {$\bar{x} = 0$};
+      \draw[arrow] (1.6, 0) -- (2.1, 0);
+
+      % cosine and sine of every score, the dotted line leads from the score to its height on the wave
+      \foreach \c/\shift in {3.75/0, 7.25/-90} {
+        \draw[axis] (\c - 1.45, 0) -- (\c + 1.45, 0);
+        \draw[gray] (\c, -0.13) -- (\c, 0.13);
+        \draw[gray, thick, domain=-2.4:2.4, samples=80, smooth]
+          plot ({\c + 0.55*\x}, {0.95*cos(\x r + \shift)});
+        \foreach \s in \scores {
+          \draw[densely dotted] ({\c + 0.55*\s}, 0) -- ({\c + 0.55*\s}, {0.95*cos(\s r + \shift)});
+          \node[article] at ({\c + 0.55*\s}, {0.95*cos(\s r + \shift)}) {};
+        }
+      }
+      \draw[arrow] (8.85, 0) -- (9.35, 0);
+
+      % window vector
+      \node[model, minimum width=3.5cm] at (11.2, 0) {$\mathbf{z}_{\name} \approx (\vectorvalues)$};
+    \end{scope}
+  }
+  \draw[gray!50] (-1.5, -1.45) -- (12.95, -1.45);
+  \draw[gray!50] (-1.5, -4.35) -- (12.95, -4.35);
+
+  % regression on the window vector, its lags and the ics lags
+  \node[vector] (icslags) at (1.4, -5.05) {$\mathrm{ICS}_{t-1},\, \mathrm{ICS}_{t-2},\, \mathrm{ICS}_{t-3}$};
+  \node[vector] (zlags) at (5.7, -5.05) {$\mathbf{z}_{t-1},\, \mathbf{z}_{t-2},\, \mathbf{z}_{t-3}$};
+  \node[vector] (z) at (10.0, -5.05) {$\mathbf{z}_t$};
+  \node[model, minimum width=12.2cm] (ridge) at (5.7, -6.4) {Ridge regression};
+  \node[target] (ics) at (5.7, -7.7) {Predicted $\mathrm{ICS}_t$};
+  \foreach \n in {icslags, zlags, z} {\draw[arrow] (\n.south) -- (\n.south |- ridge.north);}
+  \draw[arrow] (ridge.south) -- (ics.north);
+\end{tikzpicture}
+\end{document}

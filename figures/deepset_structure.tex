@@ -1,0 +1,75 @@
+% structure of the deepset model: article vectors -> encodings -> learned news index -> one ics value
+% compile with pdflatex, the output deepset_structure.pdf is included in the thesis with \includegraphics
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usetikzlibrary{positioning, fit, arrows.meta, calc}
+
+\hyphenpenalty=10000
+\begin{document}
+\begin{tikzpicture}[
+    font=\small,
+    vector/.style={draw, minimum width=0.9cm, minimum height=0.6cm, fill=gray!20},
+    encoder/.style={draw, thick, rounded corners, minimum width=0.9cm, minimum height=0.6cm, fill=gray!8},
+    dots/.style={minimum width=0.9cm, minimum height=0.6cm},
+    bag/.style={draw, dashed, rounded corners, inner sep=5pt},
+    model/.style={draw, thick, rounded corners, fill=gray!8, align=center, minimum height=1.0cm},
+    target/.style={draw, thick, rounded corners, minimum width=1.6cm, minimum height=0.7cm, inner xsep=8pt},
+    explanation/.style={align=left, text width=4.3cm, anchor=west},
+    arrow/.style={-{Stealth}, thick}
+  ]
+
+  % article vectors of one release window
+  \node[vector] (x1) at (0, 0) {$x_1$};
+  \node[vector] (x2) at (1.3, 0) {$x_2$};
+  \node[dots] (xd) at (2.6, 0) {$\cdots$};
+  \node[vector] (xn) at (3.9, 0) {$x_n$};
+  \node[bag, fit=(x1)(xn), label={above:Release window $t$}] (xbag) {};
+
+  % the same encoder for every article
+  \node[encoder] (p1) at (0, -1.5) {$\phi$};
+  \node[encoder] (p2) at (1.3, -1.5) {$\phi$};
+  \node[dots] (pd) at (2.6, -1.5) {$\cdots$};
+  \node[encoder] (pn) at (3.9, -1.5) {$\phi$};
+
+  % encodings of the articles
+  \node[vector] (h1) at (0, -2.8) {$h_1$};
+  \node[vector] (h2) at (1.3, -2.8) {$h_2$};
+  \node[dots] (hd) at (2.6, -2.8) {$\cdots$};
+  \node[vector] (hn) at (3.9, -2.8) {$h_n$};
+  \node[bag, fit=(h1)(hn)] (hbag) {};
+
+  % pooling and the learned news index
+  \node[model, minimum width=5.2cm] (pool) at (1.95, -4.4) {Pooling and linear layer};
+  \node[vector] (z) at (1.95, -5.9) {$z_t$};
+
+  % the other inputs of the output layer
+  \node[vector, minimum width=3.6cm] (zlags) at (-1.0, -5.9) {$z_{t-1},\, z_{t-2},\, z_{t-3}$};
+  \node[vector, minimum width=3.6cm] (icslags) at (4.9, -5.9)
+    {$\mathrm{ICS}_{t-1},\, \mathrm{ICS}_{t-2},\, \mathrm{ICS}_{t-3}$};
+
+  % output layer and the prediction
+  \node[model, minimum width=9.5cm] (rho) at (1.95, -7.5) {Linear output layer $\rho$};
+  \node[target] (ics) at (1.95, -9.0) {Predicted $\mathrm{ICS}_t$};
+
+  % explanation of the steps
+  \node[explanation] at (7.2, 0) {\textbf{Input:} one vector of values for each article};
+  \node[explanation] at (7.2, -1.5) {\textbf{1. Encode:} the same small neural network $\phi$ for every article};
+  \node[explanation] at (7.2, -4.4) {\textbf{2. Combine:} all encodings become one learned news index $z_t$};
+  \node[explanation] at (7.2, -5.9) {\textbf{Add the past:} previous news indices and ICS values};
+  \node[explanation] at (7.2, -7.5) {\textbf{3. Predict:} one ICS value for the release window};
+
+  % arrows
+  \foreach \i in {1, 2, n} {
+    \draw[arrow] (x\i.south) -- (p\i.north);
+    \draw[arrow] (p\i.south) -- (h\i.north);
+  }
+  \draw[arrow] (hbag.south) -- (pool.north);
+  \draw[arrow] (pool.south) -- (z.north);
+  \draw[arrow] (z.south) -- (z.south |- rho.north);
+  \draw[arrow] (zlags.south) -- (zlags.south |- rho.north);
+  \draw[arrow] (icslags.south) -- (icslags.south |- rho.north);
+  \draw[arrow] (rho.south) -- (ics.north);
+\end{tikzpicture}
+\end{document}
